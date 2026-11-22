@@ -78,6 +78,8 @@ https://eodhd.com/
 
 https://github.com/fja05680/sp500
 
+https://github.com/openbq-org/OpenBB
+
 https://github.com/mortada/fredapi
 
 https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting
