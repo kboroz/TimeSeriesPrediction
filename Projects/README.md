@@ -92,6 +92,8 @@ https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html
 
 https://www.financialdatasets.ai/
 
+https://microstructure.exchange/resources
+
 https://github.com/virattt/dexter
 
 https://github.com/andymogul/SpilloverVolPrediction/tree/main
